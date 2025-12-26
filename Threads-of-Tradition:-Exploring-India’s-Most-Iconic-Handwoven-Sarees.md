@@ -6,7 +6,7 @@ Handloom sarees are more than clothing; they represent livelihoods, cultural con
 
 ### Varanasi Saree: A Legacy Woven in Silk and Gold
 
-The **[[varanasi saree](https://weaverstory.com/collections/banarasi-saree)](https://weaverstory.com/collections/banarasi-saree)** is one of the most celebrated symbols of Indian textile excellence. Originating from the ancient city of Varanasi, this saree is known for its rich silk base and intricate zari patterns inspired by Mughal art and architecture. Motifs such as florals, paisleys, and ornamental borders lend the saree a regal appearance that has been cherished for centuries. Traditionally worn during weddings and auspicious occasions, it represents prosperity, elegance, and deep-rooted cultural heritage.
+The [varanasi saree](https://weaverstory.com/collections/banarasi-saree) is one of the most celebrated symbols of Indian textile excellence. Originating from the ancient city of Varanasi, this saree is known for its rich silk base and intricate zari patterns inspired by Mughal art and architecture. Motifs such as florals, paisleys, and ornamental borders lend the saree a regal appearance that has been cherished for centuries. Traditionally worn during weddings and auspicious occasions, it represents prosperity, elegance, and deep-rooted cultural heritage.
 
 ### Craftsmanship Behind the Varanasi Weave
 
@@ -18,7 +18,7 @@ Chanderi sarees originate from Madhya Pradesh and are admired for their lightwei
 
 ### Understanding the Appeal of Chanderi Pure Silk Sarees
 
-A **[ [chanderi pure silk saree](https://weaverstory.com/collections/handwoven-chanderi-sarees,)](https://weaverstory.com/collections/handwoven-chanderi-sarees,)** stands out for its delicate balance of luxury and comfort. Pure silk enhances the fabric’s natural sheen while maintaining its lightweight feel, making it ideal for both festive and formal occasions. These sarees showcase fine weaving techniques that allow intricate motifs to appear almost translucent against the fabric. The elegance of pure silk Chanderi sarees lies in their simplicity, offering a refined alternative to more heavily embellished drapes.
+A [chanderi pure silk saree](https://weaverstory.com/collections/handwoven-chanderi-sarees) stands out for its delicate balance of luxury and comfort. Pure silk enhances the fabric’s natural sheen while maintaining its lightweight feel, making it ideal for both festive and formal occasions. These sarees showcase fine weaving techniques that allow intricate motifs to appear almost translucent against the fabric. The elegance of pure silk Chanderi sarees lies in their simplicity, offering a refined alternative to more heavily embellished drapes.
 
 ### Comparing Heirloom Weaves and Everyday Elegance
 
